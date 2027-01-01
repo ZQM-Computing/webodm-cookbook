@@ -32,6 +32,8 @@ Drone and imagery practitioners who turn photos into orthomosaics and elevation 
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For flight-data quality, task options, and accuracy checks, see [docs/processing-workflow.md](docs/processing-workflow.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
